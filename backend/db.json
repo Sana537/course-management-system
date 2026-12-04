@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "username": "jason",
+      "password": "jason123",
+      "confirmPassword": "jason123",
+      "email": "jason@gmail.com",
+      "gender": "male",
+      "id": "93xPO-5Z4bg",
+      "role": "user"
+    },
+    {
+      "username": "lucia",
+      "password": "lucia456",
+      "confirmPassword": "lucia456",
+      "email": "lucia@gmail.com",
+      "gender": "female",
+      "id": "Wr27GJFZ6eY",
+      "role": "admin"
+    }
+  ],
+  "cart": [
+    {
+      "cName": "Javascript, HTML, CSS",
+      "cPrice": "2000",
+      "cImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGa3b2ebzRsA5WpfTsn4xgk1_4IcFmt4Xjz03ds310sw&s=10https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGa3b2ebzRsA5WpfTsn4xgk1_4IcFmt4Xjz03ds310sw&s=10",
+      "cTrainer": "Mr Ravishastry",
+      "cDescription": "API, fetch method, JSON, AJAX, Single page applications, all important html and css concepts.",
+      "cDuration": "1 month",
+      "courseId": "2TpjK8UlrdY",
+      "userId": "93xPO-5Z4bg",
+      "quantity": 2,
+      "id": "m8uQzuSHJ8M"
+    }
+  ],
+  "courses": [
+    {
+      "cName": "Python",
+      "cPrice": "3000",
+      "cImg": "https://miro.medium.com/1*3IcLSFuT8PQg4cUBaRXH1A.png",
+      "cTrainer": "Mr Chetan",
+      "cDuration": "3 Months",
+      "cDescription": "fundamentals",
+      "id": "MoQrIRGJDVM"
+    },
+    {
+      "cName": "Javascript, HTML, CSS",
+      "cPrice": "2000",
+      "cImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGa3b2ebzRsA5WpfTsn4xgk1_4IcFmt4Xjz03ds310sw&s=10https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGa3b2ebzRsA5WpfTsn4xgk1_4IcFmt4Xjz03ds310sw&s=10",
+      "cTrainer": "Mr Ravishastry",
+      "cDescription": "API, fetch method, JSON, AJAX, Single page applications, all important html and css concepts.",
+      "cDuration": "1 month",
+      "id": "2TpjK8UlrdY"
+    },
+    {
+      "cName": "Java",
+      "cPrice": "4000",
+      "cImg": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFbqnNfTJmRpNs6pFW0sMeUMMvgbRhDZTk1d0tfoBFwQ&s=10",
+      "cTrainer": "Mr Pavan",
+      "cDescription": "Learn from basic datatypes, functions, OOPs, methods, file handling and exceptional handling concepts.",
+      "cDuration": "2.5 Months",
+      "id": "8rTfxP2SF84"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
