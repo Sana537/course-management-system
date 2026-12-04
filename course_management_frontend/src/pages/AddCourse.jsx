@@ -34,7 +34,7 @@ const AddCourse = () => {
 
     let data={...cDetails,id:randomId()}
 
-    let already=await axios.get(`http://localhost:5000/courses?cName=${cName}&cDuration=${cDuration}&cTrainer=${cTrainer}`)
+    let already=await axios.get(`${import.meta.env.VITE_API_URL}/courses?cName=${cName}&cDuration=${cDuration}&cTrainer=${cTrainer}`)
     console.log(already)
 
     if (already.data.length>0){
@@ -43,7 +43,7 @@ const AddCourse = () => {
     }
 
     try{
-      let res=await axios.post('http://localhost:5000/courses',data)
+      let res=await axios.post(`${import.meta.env.VITE_API_URL}/courses`,data)
 
       if (res.status===201){
 

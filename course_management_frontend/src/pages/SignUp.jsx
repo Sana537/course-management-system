@@ -36,13 +36,13 @@ const SignUp = () => {
     }
 
     let data={...formData,id:randomId(),role:"user"}
-    let already=await axios.get(`http://localhost:5000/users?email=${email}`)
+    let already=await axios.get(`${import.meta.env.VITE_API_URL}/users?email=${email}`)
     console.log(already)
     if (already.data.length>0){
       toast.error('User exists already')
     }
     else{
-      let res=await axios.post('http://localhost:5000/users',data)
+      let res=await axios.post(`${import.meta.env.VITE_API_URL}/users`,data)
       if (res.status==201){
         toast.success('User created successfully')
         navigate("/login")

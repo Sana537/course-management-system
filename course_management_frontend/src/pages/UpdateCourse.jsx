@@ -37,7 +37,7 @@ const UpdateCourse = () => {
   let handleSubmit= async (e)=>{
     e.preventDefault()
 
-    let res=await axios.put(`http://localhost:5000/courses/${id}`,cDetails)
+    let res=await axios.put(`${import.meta.env.VITE_API_URL}/courses/${id}`,cDetails)
     console.log(res)
 
     if (res.status==200){

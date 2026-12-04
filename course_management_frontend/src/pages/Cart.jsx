@@ -8,13 +8,13 @@ const Cart = () => {
     let [cart,setCart]=useState([])
 
     let getCart=async()=>{
-        let res=await axios.get(`http://localhost:5000/cart?userId=${user.id}`)
+        let res=await axios.get(`${import.meta.env.VITE_API_URL}/cart?userId=${user.id}`)
         setCart(res.data)
     }
 
     let removeFromCart = async (id) => {
         try {
-            await axios.delete(`http://localhost:5000/cart/${id}`)
+            await axios.delete(`${import.meta.env.VITE_API_URL}/cart/${id}`)
 
             // Remove the course from the local cart state
             setCart((prevCart) => {
@@ -39,13 +39,13 @@ const Cart = () => {
 
     try {
         if (newQuantity === 0) {
-        await axios.delete(`http://localhost:5000/cart/${course.id}`)
+        await axios.delete(`${import.meta.env.VITE_API_URL}/cart/${course.id}`)
 
         setCart((prevCart) => {
             return prevCart.filter((item) => item.id !== course.id)
         })
         } else {
-        await axios.patch(`http://localhost:5000/cart/${course.id}`, {
+        await axios.patch(`${import.meta.env.VITE_API_URL}/cart/${course.id}`, {
             quantity: newQuantity
         })
 

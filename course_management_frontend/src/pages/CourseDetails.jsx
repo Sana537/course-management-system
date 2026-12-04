@@ -41,15 +41,14 @@ const CourseDetails = () => {
 
   try {
     // Check whether this course is already in this user's cart
-    let existingRes = await axios.get(
-      `http://localhost:5000/cart?userId=${user.id}&courseId=${courseData.id}`
+    let existingRes = await axios.get(`${import.meta.env.VITE_API_URL}/cart?userId=${user.id}&courseId=${courseData.id}`
     )
 
     if (existingRes.data.length > 0) {
       // Course already exists: increase quantity
       let existingCourse = existingRes.data[0]
 
-      await axios.patch(`http://localhost:5000/cart/${existingCourse.id}`, {
+      await axios.patch(`${import.meta.env.VITE_API_URL}/cart/${existingCourse.id}`, {
         quantity: Number(existingCourse.quantity || 1) + 1
       })
 
@@ -58,7 +57,7 @@ const CourseDetails = () => {
       // Course is not in cart: add it with quantity 1
       let { id: courseId, ...courseDetails } = courseData
 
-      await axios.post('http://localhost:5000/cart', {
+      await axios.post(`${import.meta.env.VITE_API_URL}/cart`, {
         ...courseDetails,
         courseId: courseId,
         userId: user.id,

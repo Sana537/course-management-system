@@ -15,7 +15,7 @@ const CourseContext = ({children}) => {
     }
 
     let getAllCourses= async()=>{
-        let res= await axios.get('http://localhost:5000/courses')
+        let res= await axios.get(`${import.meta.env.VITE_API_URL}/courses`)
 
         if (res.status==200 && res.data.length>0){
             setAllCourses(res.data)
@@ -37,7 +37,7 @@ const CourseContext = ({children}) => {
         let filtered=allCourses?.filter((el)=>el.id!=id)
         setAllCourses(filtered)
 
-        let res=await axios.delete(`http://localhost:5000/courses/${id}`)
+        let res=await axios.delete(`${import.meta.env.VITE_API_URL}/courses/${id}`)
         console.log(res)
     }
 

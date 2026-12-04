@@ -30,7 +30,7 @@ const Login = () => {
     // console.log("Password:", JSON.stringify(password))
     // console.log("Role:", JSON.stringify(role))
 
-    let res=await axios.get(`http://localhost:5000/users?email=${email}&password=${password}&role=${role}`)
+    let res=await axios.get(`${import.meta.env.VITE_API_URL}/users?email=${email}&password=${password}&role=${role}`)
 
     console.log(res.data)
 
